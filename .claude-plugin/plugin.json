@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "name": "django-helpers",
+  "version": "1.0.0",
+  "agents": [
+    {
+      "name": "django-simplifier",
+      "description": "Refines Django/Python code for clarity and PEP-8 compliance.",
+      "prompt_file": "../agents/django-simplifier.md" 
+    },
+    {
+      "name": "django-performance-optimizer",
+      "description": "Analyzes Django applications for performance bottlenecks and provides optimization recommendations.",
+      "prompt_file": "../agents/django-performance-optimizer.md"
+    },
+    {
+      "name": "django-security-analyzer",
+      "description": "Analyzes Django code for security vulnerabilities and best practices.",
+      "prompt_file": "../agents/django-security-analyzer.md"
+    }
+  ]
+}

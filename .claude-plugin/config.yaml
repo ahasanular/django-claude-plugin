@@ -1,0 +1,63 @@
+# Django Claude Code Plugin Configuration
+version: 1.0.0
+name: django-claude-code
+description: A collection of Claude Code plugins for Django development
+
+plugins:
+  django-simplifier:
+    enabled: true
+    model: opus
+    version: 1.0.0
+    focus: recent_changes
+    strictness: medium
+    django_specific:
+      orm_optimization: true
+      template_analysis: true
+      code_quality: true
+
+  django-security-analyzer:
+    enabled: true
+    model: opus
+    version: 1.0.0
+    focus: full_analysis
+    severity_threshold: medium
+    django_specific:
+      vulnerability_detection: true
+      authentication_checks: true
+      template_security: true
+
+  django-performance-optimizer:
+    enabled: true
+    model: opus
+    version: 1.0.0
+    focus: performance_critical
+    impact_threshold: high
+    django_specific:
+      query_optimization: true
+      caching_strategies: true
+      memory_analysis: true
+
+# Marketplace configuration
+marketplace:
+  name: django-claude-code
+  description: Official Django Claude Code plugin marketplace
+  url: https://github.com/your-username/django-claude-plugin
+  maintainer: Your Name
+  email: your.email@example.com
+
+# Agent discovery settings
+agent_discovery:
+  paths:
+    - agents/**
+  file_patterns:
+    - "*.md"
+  ignore_patterns:
+    - "**/test/*"
+    - "**/examples/*"
+
+# Default settings for all agents
+defaults:
+  model: opus
+  temperature: 0.3
+  max_tokens: 4096
+  timeout: 300
